@@ -1,5 +1,5 @@
 * [Home][1]
-* [Code-snippets][2]
+* [Code snippets][2]
     * [propwpf][8]
 * [Item templates][3]
     * [RelayCommand][5]
