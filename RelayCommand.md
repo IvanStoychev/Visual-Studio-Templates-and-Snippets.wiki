@@ -155,7 +155,7 @@ As you see there is a generic and non-generic version of the code. The generic v
 
 * The "RaiseCanExecuteChanged" method checks if the command can be executed.
 <br/>It needs to be called every time there is a change in the conditions which dictate whether the command can be executed, or it is possible that such a change has occurred or you need to make sure the command can or can not be executed at some moment.
-<br/><br/>This method sort of "refreshes" whether execution is possible, since if the condition, which dictates that, changes that change in condition will not be automatically reflected on the UI.
+<br/><br/>This method needs to be called explicitly each time, because whether the command can be executed will not be automatically updated.
 
 * The "Execute" method of this class calls the Action defined in its construction.
 
