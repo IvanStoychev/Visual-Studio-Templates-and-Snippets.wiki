@@ -3,7 +3,7 @@ Welcome to the **Visual Studio Templates and Snippets** wiki!
 Here you can find detailed information about each template and snippet.
 
 Use the sidebar for navigation or follow the links below:
-<br/>[Snippets][1]
+<br/>[Code snippets][1]
 <br/>[Item templates][2]
 <br/>[Project templates][3]
 
