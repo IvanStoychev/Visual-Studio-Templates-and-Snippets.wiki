@@ -159,7 +159,7 @@ As you see there is a generic and non-generic version of the code. The generic v
 
 * The "Execute" method of this class calls the Action defined in its construction.
 
-* "CanExecute" method will call the function provided in the class construction, which should return a boolean indicating whether the command can be executed or not. If no function was provided this method will always return "true" if the Action to be executed isn't null.
+* "CanExecute" method will call the function provided in the class construction, which should return a boolean indicating whether the command can be executed or not. If no function was provided this method will always return "true", provided the Action to be executed isn't null.
 
 
 [1]: https://gist.github.com/IvanStoychev/012a73574cb22bb847d4cb9cb9568aaf#file-relaycommand-cs
